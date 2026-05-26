@@ -1,0 +1,254 @@
+- generic [ref=e50]:
+  - banner [ref=e52]:
+    - generic [ref=e54]:
+      - img "Logo Rotaract Aurora" [ref=e55]
+      - img "Quiniela Rotaract Aurora 2026" [ref=e57]
+    - generic [ref=e58]:
+      - link "Soporte" [ref=e59] [cursor=pointer]:
+        - /url: /support
+        - img [ref=e60]
+        - text: Soporte
+      - button "Cerrar sesión" [ref=e62]:
+        - img [ref=e63]
+        - text: Cerrar sesión
+  - generic [ref=e66]:
+    - complementary [ref=e67]:
+      - navigation [ref=e68]:
+        - paragraph [ref=e69]: Menú
+        - link "Inicio" [ref=e70] [cursor=pointer]:
+          - /url: /home
+          - img [ref=e72]
+          - text: Inicio
+        - link "Predicciones" [ref=e75] [cursor=pointer]:
+          - /url: /picks
+          - img [ref=e77]
+          - text: Predicciones
+        - link "Tabla" [ref=e81] [cursor=pointer]:
+          - /url: /leaderboard
+          - img [ref=e83]
+          - text: Tabla
+        - link "Reglas" [ref=e89] [cursor=pointer]:
+          - /url: /rules
+          - img [ref=e91]
+          - text: Reglas
+        - paragraph [ref=e94]: Administración
+        - link "Usuarios" [ref=e95] [cursor=pointer]:
+          - /url: /admin-users
+          - img [ref=e97]
+          - text: Usuarios
+        - link "Partidos" [ref=e102] [cursor=pointer]:
+          - /url: /admin-matches
+          - img [ref=e104]
+          - text: Partidos
+        - link "Branding" [ref=e111] [cursor=pointer]:
+          - /url: /admin/branding
+          - img [ref=e113]
+          - text: Branding
+        - link "Reportes" [ref=e119] [cursor=pointer]:
+          - /url: /admin/reports
+          - img [ref=e121]
+          - text: Reportes
+        - link "Configuración" [ref=e122] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e124]
+          - text: Configuración
+      - generic [ref=e128]:
+        - generic [ref=e129]: U
+        - generic [ref=e130]:
+          - paragraph [ref=e131]: Administrador
+          - text: ● Admin
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - heading "Gestión de usuarios" [level=1] [ref=e136]
+          - paragraph [ref=e137]: Aprueba, rechaza y supervisa los participantes registrados.
+        - generic [ref=e138]:
+          - img [ref=e139]
+          - textbox "Buscar por nombre o email..." [ref=e142]
+      - tablist [ref=e143]:
+        - tab "Dashboard" [ref=e144]:
+          - img [ref=e145]
+          - text: Dashboard
+        - tab "Usuarios" [selected] [ref=e150]:
+          - img [ref=e151]
+          - text: Usuarios
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - button "Todos" [ref=e158]
+          - button "Pendientes" [ref=e159]
+          - button "Aprobados" [ref=e160]
+          - button "Rechazados" [ref=e161]
+          - button "Bloqueados" [ref=e162]
+        - button "Exportar CSV" [ref=e164]:
+          - img [ref=e165]
+          - text: Exportar CSV
+        - generic [ref=e168]:
+          - table [ref=e169]:
+            - rowgroup [ref=e170]:
+              - row "Usuario Registro Rol Estado Acciones" [ref=e171]:
+                - columnheader "Usuario" [ref=e172]
+                - columnheader "Registro" [ref=e173]
+                - columnheader "Rol" [ref=e174]
+                - columnheader "Estado" [ref=e175]
+                - columnheader "Acciones" [ref=e176]
+            - rowgroup [ref=e177]:
+              - row "A alejandro alejandro@gmail.com 22 may 2026, 07:50 p. m. USER Activo Ver detalle" [ref=e178]:
+                - cell "A alejandro alejandro@gmail.com" [ref=e179]:
+                  - generic [ref=e180]:
+                    - generic [ref=e181]: A
+                    - generic [ref=e182]:
+                      - paragraph [ref=e183]: alejandro
+                      - paragraph [ref=e184]: alejandro@gmail.com
+                - cell "22 may 2026, 07:50 p. m." [ref=e185]
+                - cell "USER" [ref=e186]
+                - cell "Activo" [ref=e187]:
+                  - generic [ref=e188]: Activo
+                - cell "Ver detalle" [ref=e189]:
+                  - button "Ver detalle" [ref=e190]:
+                    - img [ref=e191]
+                    - text: Ver detalle
+              - row "A alberto alberto@gmail.com 22 may 2026, 06:37 p. m. USER Activo Ver detalle" [ref=e194]:
+                - cell "A alberto alberto@gmail.com" [ref=e195]:
+                  - generic [ref=e196]:
+                    - generic [ref=e197]: A
+                    - generic [ref=e198]:
+                      - paragraph [ref=e199]: alberto
+                      - paragraph [ref=e200]: alberto@gmail.com
+                - cell "22 may 2026, 06:37 p. m." [ref=e201]
+                - cell "USER" [ref=e202]
+                - cell "Activo" [ref=e203]:
+                  - generic [ref=e204]: Activo
+                - cell "Ver detalle" [ref=e205]:
+                  - button "Ver detalle" [ref=e206]:
+                    - img [ref=e207]
+                    - text: Ver detalle
+              - row "LL luis lopez luis@gmail.com 22 may 2026, 06:12 p. m. USER Rechazado Ver detalle" [ref=e210]:
+                - cell "LL luis lopez luis@gmail.com" [ref=e211]:
+                  - generic [ref=e212]:
+                    - generic [ref=e213]: LL
+                    - generic [ref=e214]:
+                      - paragraph [ref=e215]: luis lopez
+                      - paragraph [ref=e216]: luis@gmail.com
+                - cell "22 may 2026, 06:12 p. m." [ref=e217]
+                - cell "USER" [ref=e218]
+                - cell "Rechazado" [ref=e219]:
+                  - generic [ref=e220]: Rechazado
+                - cell "Ver detalle" [ref=e221]:
+                  - button "Ver detalle" [ref=e222]:
+                    - img [ref=e223]
+                    - text: Ver detalle
+              - row "EB E2E Bloqueado e2e.bloqueado@quiniela.local 22 may 2026, 06:10 p. m. USER Bloqueado Ver detalle" [ref=e226]:
+                - cell "EB E2E Bloqueado e2e.bloqueado@quiniela.local" [ref=e227]:
+                  - generic [ref=e228]:
+                    - generic [ref=e229]: EB
+                    - generic [ref=e230]:
+                      - paragraph [ref=e231]: E2E Bloqueado
+                      - paragraph [ref=e232]: e2e.bloqueado@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e233]
+                - cell "USER" [ref=e234]
+                - cell "Bloqueado" [ref=e235]:
+                  - generic [ref=e236]: Bloqueado
+                - cell "Ver detalle" [ref=e237]:
+                  - button "Ver detalle" [ref=e238]:
+                    - img [ref=e239]
+                    - text: Ver detalle
+              - row "ER E2E Rechazado 2 e2e.rechazado2@quiniela.local 22 may 2026, 06:10 p. m. USER Rechazado Ver detalle" [ref=e242]:
+                - cell "ER E2E Rechazado 2 e2e.rechazado2@quiniela.local" [ref=e243]:
+                  - generic [ref=e244]:
+                    - generic [ref=e245]: ER
+                    - generic [ref=e246]:
+                      - paragraph [ref=e247]: E2E Rechazado 2
+                      - paragraph [ref=e248]: e2e.rechazado2@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e249]
+                - cell "USER" [ref=e250]
+                - cell "Rechazado" [ref=e251]:
+                  - generic [ref=e252]: Rechazado
+                - cell "Ver detalle" [ref=e253]:
+                  - button "Ver detalle" [ref=e254]:
+                    - img [ref=e255]
+                    - text: Ver detalle
+              - row "ER E2E Rechazado 1 e2e.rechazado1@quiniela.local 22 may 2026, 06:10 p. m. USER Rechazado Ver detalle" [ref=e258]:
+                - cell "ER E2E Rechazado 1 e2e.rechazado1@quiniela.local" [ref=e259]:
+                  - generic [ref=e260]:
+                    - generic [ref=e261]: ER
+                    - generic [ref=e262]:
+                      - paragraph [ref=e263]: E2E Rechazado 1
+                      - paragraph [ref=e264]: e2e.rechazado1@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e265]
+                - cell "USER" [ref=e266]
+                - cell "Rechazado" [ref=e267]:
+                  - generic [ref=e268]: Rechazado
+                - cell "Ver detalle" [ref=e269]:
+                  - button "Ver detalle" [ref=e270]:
+                    - img [ref=e271]
+                    - text: Ver detalle
+              - row "ES E2E Super Admin e2e.superadmin@quiniela.local 22 may 2026, 06:10 p. m. SUPER_ADMIN Activo Ver detalle" [ref=e274]:
+                - cell "ES E2E Super Admin e2e.superadmin@quiniela.local" [ref=e275]:
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: ES
+                    - generic [ref=e278]:
+                      - paragraph [ref=e279]: E2E Super Admin
+                      - paragraph [ref=e280]: e2e.superadmin@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e281]
+                - cell "SUPER_ADMIN" [ref=e282]
+                - cell "Activo" [ref=e283]:
+                  - generic [ref=e284]: Activo
+                - cell "Ver detalle" [ref=e285]:
+                  - button "Ver detalle" [ref=e286]:
+                    - img [ref=e287]
+                    - text: Ver detalle
+              - row "EA E2E Admin 2 e2e.admin2@quiniela.local 22 may 2026, 06:10 p. m. ADMIN Activo Ver detalle" [ref=e290]:
+                - cell "EA E2E Admin 2 e2e.admin2@quiniela.local" [ref=e291]:
+                  - generic [ref=e292]:
+                    - generic [ref=e293]: EA
+                    - generic [ref=e294]:
+                      - paragraph [ref=e295]: E2E Admin 2
+                      - paragraph [ref=e296]: e2e.admin2@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e297]
+                - cell "ADMIN" [ref=e298]
+                - cell "Activo" [ref=e299]:
+                  - generic [ref=e300]: Activo
+                - cell "Ver detalle" [ref=e301]:
+                  - button "Ver detalle" [ref=e302]:
+                    - img [ref=e303]
+                    - text: Ver detalle
+              - row "EA E2E Admin 1 e2e.admin1@quiniela.local 22 may 2026, 06:10 p. m. ADMIN Activo Ver detalle" [ref=e306]:
+                - cell "EA E2E Admin 1 e2e.admin1@quiniela.local" [ref=e307]:
+                  - generic [ref=e308]:
+                    - generic [ref=e309]: EA
+                    - generic [ref=e310]:
+                      - paragraph [ref=e311]: E2E Admin 1
+                      - paragraph [ref=e312]: e2e.admin1@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e313]
+                - cell "ADMIN" [ref=e314]
+                - cell "Activo" [ref=e315]:
+                  - generic [ref=e316]: Activo
+                - cell "Ver detalle" [ref=e317]:
+                  - button "Ver detalle" [ref=e318]:
+                    - img [ref=e319]
+                    - text: Ver detalle
+              - row "EA E2E Activo 4 e2e.activo4@quiniela.local 22 may 2026, 06:10 p. m. USER Activo Ver detalle" [ref=e322]:
+                - cell "EA E2E Activo 4 e2e.activo4@quiniela.local" [ref=e323]:
+                  - generic [ref=e324]:
+                    - generic [ref=e325]: EA
+                    - generic [ref=e326]:
+                      - paragraph [ref=e327]: E2E Activo 4
+                      - paragraph [ref=e328]: e2e.activo4@quiniela.local
+                - cell "22 may 2026, 06:10 p. m." [ref=e329]
+                - cell "USER" [ref=e330]
+                - cell "Activo" [ref=e331]:
+                  - generic [ref=e332]: Activo
+                - cell "Ver detalle" [ref=e333]:
+                  - button "Ver detalle" [ref=e334]:
+                    - img [ref=e335]
+                    - text: Ver detalle
+          - generic [ref=e338]:
+            - paragraph [ref=e339]: Mostrando 1–10 de 22
+            - generic [ref=e340]:
+              - button [disabled] [ref=e341]:
+                - img [ref=e342]
+              - button "1" [ref=e344]
+              - button "2" [ref=e345]
+              - button "3" [ref=e346]
+              - button [ref=e347]:
+                - img [ref=e348]

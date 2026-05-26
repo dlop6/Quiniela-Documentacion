@@ -1,0 +1,52 @@
+- generic [ref=e3]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e7]
+      - generic [ref=e13]: Quiniela Mundial 2026
+    - link "Soporte" [ref=e58] [cursor=pointer]:
+      - /url: /support
+      - img [ref=e59]
+      - text: Soporte
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - heading "Quiniela Mundial 2026" [level=1] [ref=e65]
+        - paragraph [ref=e66]: Inicia sesión para continuar
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - link "Iniciar sesión" [ref=e69] [cursor=pointer]:
+            - /url: /login
+          - link "Registrarse" [ref=e70] [cursor=pointer]:
+            - /url: /register
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: Correo electrónico
+            - textbox "nombre@ejemplo.com" [ref=e74]
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: Contraseña
+              - link "¿Olvidaste tu contraseña?" [ref=e78] [cursor=pointer]:
+                - /url: /recuperar-contrasena
+            - generic [ref=e79]:
+              - textbox [ref=e80]
+              - button "Mostrar contraseña" [ref=e81]:
+                - img [ref=e82]
+          - button "Continuar" [ref=e85]
+      - paragraph [ref=e86]:
+        - text: Al continuar, aceptas los
+        - link "Términos de servicio" [ref=e87] [cursor=pointer]:
+          - /url: "#"
+        - text: y la
+        - link "Política de privacidad" [ref=e88] [cursor=pointer]:
+          - /url: "#"
+        - text: de Rotaract Aurora.
+  - contentinfo [ref=e50]:
+    - generic [ref=e51]:
+      - generic [ref=e52]: © 2026 Quiniela Mundial. Todos los derechos reservados.
+      - generic [ref=e53]:
+        - link "Privacidad" [ref=e54] [cursor=pointer]:
+          - /url: "#"
+        - link "Términos" [ref=e55] [cursor=pointer]:
+          - /url: "#"
+        - link "Centro de ayuda" [ref=e56] [cursor=pointer]:
+          - /url: "#"

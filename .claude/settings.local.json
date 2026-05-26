@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Bash",
+      "mcp__Atlassian-Rovo-MCP__getAccessibleAtlassianResources",
+      "mcp__Atlassian-Rovo-MCP__searchJiraIssuesUsingJql",
+      "mcp__Atlassian-Rovo-MCP__getJiraProjectIssueTypesMetadata",
+      "mcp__Atlassian-Rovo-MCP__getIssueLinkTypes",
+      "mcp__Atlassian-Rovo-MCP__getJiraIssue",
+      "mcp__Atlassian-Rovo-MCP__createJiraIssue",
+      "mcp__Atlassian-Rovo-MCP__createIssueLink",
+      "mcp__Atlassian-Rovo-MCP__editJiraIssue"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)",
+      "Write(**/.env)",
+      "Write(**/.env.*)",
+      "Bash(cat **/.env*)",
+      "Bash(less **/.env*)",
+      "Bash(more **/.env*)",
+      "Bash(grep * **/.env*)",
+      "Bash(vim **/.env*)",
+      "Bash(nano **/.env*)"
+    ]
+  }
+}

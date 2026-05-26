@@ -1,0 +1,52 @@
+- generic [ref=e3]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - img "Logo Rotaract Aurora" [ref=e7]
+      - img "Quiniela Rotaract Aurora 2026" [ref=e9]
+    - link "Soporte" [ref=e10] [cursor=pointer]:
+      - /url: /support
+      - img [ref=e11]
+      - text: Soporte
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Quiniela Mundial 2026" [level=1] [ref=e19]
+        - paragraph [ref=e20]: Inicia sesión para continuar
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - link "Iniciar sesión" [ref=e23] [cursor=pointer]:
+            - /url: /login
+          - link "Registrarse" [ref=e24] [cursor=pointer]:
+            - /url: /register
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Correo electrónico
+            - textbox "nombre@ejemplo.com" [ref=e28]
+          - generic [ref=e29]:
+            - generic [ref=e30]:
+              - generic [ref=e31]: Contraseña
+              - link "¿Olvidaste tu contraseña?" [ref=e32] [cursor=pointer]:
+                - /url: /recuperar-contrasena
+            - generic [ref=e33]:
+              - textbox [ref=e34]
+              - button "Mostrar contraseña" [ref=e35]:
+                - img [ref=e36]
+          - button "Continuar" [ref=e39]
+      - paragraph [ref=e40]:
+        - text: Al continuar, aceptas los
+        - link "Términos de servicio" [ref=e41] [cursor=pointer]:
+          - /url: "#"
+        - text: y la
+        - link "Política de privacidad" [ref=e42] [cursor=pointer]:
+          - /url: "#"
+        - text: de Rotaract Aurora.
+  - contentinfo [ref=e43]:
+    - generic [ref=e44]:
+      - generic [ref=e45]: © 2026 Quiniela Mundial. Todos los derechos reservados.
+      - generic [ref=e46]:
+        - link "Privacidad" [ref=e47] [cursor=pointer]:
+          - /url: "#"
+        - link "Términos" [ref=e48] [cursor=pointer]:
+          - /url: "#"
+        - link "Centro de ayuda" [ref=e49] [cursor=pointer]:
+          - /url: "#"

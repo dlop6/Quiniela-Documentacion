@@ -1,0 +1,43 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - img "Logo Rotaract Aurora" [ref=e10]
+      - img "Quiniela Rotaract Aurora 2026" [ref=e12]
+    - generic [ref=e13]:
+      - link "Soporte" [ref=e14] [cursor=pointer]:
+        - /url: /support
+        - img [ref=e15]
+        - text: Soporte
+      - button "Cerrar sesión" [ref=e17]:
+        - img [ref=e18]
+        - text: Cerrar sesión
+  - generic [ref=e192]:
+    - generic [ref=e193]:
+      - heading "Sube tu comprobante" [level=1] [ref=e194]
+      - paragraph [ref=e195]: Adjunta el comprobante de tu transferencia. La activación no es automática — queda sujeta a revisión administrativa.
+    - generic [ref=e196]:
+      - heading "Sube tu Comprobante" [level=3] [ref=e197]:
+        - img [ref=e198]
+        - text: Sube tu Comprobante
+      - generic [ref=e200] [cursor=pointer]:
+        - img [ref=e202]
+        - paragraph [ref=e204]: Arrastra y suelta tu recibo aquí
+        - paragraph [ref=e205]: PNG, JPG o WebP (máx. 3 MB)
+        - button "Explorar archivos" [ref=e206]
+      - generic [ref=e207] [cursor=pointer]:
+        - checkbox "Confirmo que este comprobante corresponde a mi pago de inscripción" [ref=e208]
+        - generic [ref=e209]: Confirmo que este comprobante corresponde a mi pago de inscripción
+      - button "Enviar Verificación" [disabled] [ref=e210]:
+        - img [ref=e211]
+        - text: Enviar Verificación
+    - button "Guardar Progreso y Salir" [ref=e214]
+  - contentinfo [ref=e67]:
+    - generic [ref=e68]:
+      - generic [ref=e69]: © 2026 Quiniela Mundial. Todos los derechos reservados.
+      - generic [ref=e70]:
+        - link "Privacidad" [ref=e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Términos" [ref=e72] [cursor=pointer]:
+          - /url: "#"
+        - link "Centro de ayuda" [ref=e73] [cursor=pointer]:
+          - /url: "#"

@@ -1,0 +1,109 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - img "Logo Rotaract Aurora" [ref=e10]
+      - img "Quiniela Rotaract Aurora 2026" [ref=e12]
+    - generic [ref=e13]:
+      - link "Soporte" [ref=e14] [cursor=pointer]:
+        - /url: /support
+        - img [ref=e15]
+        - text: Soporte
+      - button "Cerrar sesión" [ref=e17]:
+        - img [ref=e18]
+        - text: Cerrar sesión
+  - main [ref=e75]:
+    - generic [ref=e76]:
+      - heading "Instrucciones de pago" [level=1] [ref=e77]
+      - paragraph [ref=e78]: Sigue los pasos a continuación para completar tu inscripción. El proceso toma menos de 5 minutos.
+    - generic [ref=e79]:
+      - paragraph [ref=e80]: "Antes de continuar, ten en cuenta:"
+      - paragraph [ref=e81]: • Subir tu comprobante no activa automáticamente tu cuenta.
+      - paragraph [ref=e82]: • Tu comprobante será revisado por administración antes de habilitar tu participación.
+      - paragraph [ref=e83]: • Si el comprobante es rechazado, deberás enviar uno nuevo.
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - img [ref=e89]
+          - generic [ref=e93]:
+            - generic [ref=e94]: Paso 1
+            - heading "Copia los datos bancarios" [level=2] [ref=e95]
+            - paragraph [ref=e96]: Anota o copia el número de cuenta y el nombre del beneficiario que aparecen en esta pantalla. Los necesitarás para hacer la transferencia.
+        - generic [ref=e97]:
+          - img [ref=e100]
+          - generic [ref=e103]:
+            - generic [ref=e104]: Paso 2
+            - heading "Realiza la transferencia en BI" [level=2] [ref=e105]
+            - paragraph [ref=e106]: Ingresa a tu banca en línea de Banco Industrial o visita una agencia. Transfiere el monto exacto de inscripción a la cuenta indicada.
+        - generic [ref=e107]:
+          - img [ref=e110]
+          - generic [ref=e115]:
+            - generic [ref=e116]: Paso 3
+            - heading "Guarda tu comprobante" [level=2] [ref=e117]
+            - paragraph [ref=e118]: Toma una captura de pantalla del resumen de la transferencia o anota el número de referencia. Sin comprobante no podemos aprobar tu inscripción.
+        - generic [ref=e119]:
+          - img [ref=e122]
+          - generic [ref=e125]:
+            - generic [ref=e126]: Paso 4
+            - heading "Envía tu comprobante" [level=2] [ref=e127]
+            - paragraph [ref=e128]: Sube la imagen de tu comprobante. Administración revisará la evidencia y recibirás el resultado en tu estado de activación.
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - generic [ref=e132]:
+            - img [ref=e134]
+            - generic [ref=e136]:
+              - heading "Datos para la transferencia" [level=3] [ref=e137]
+              - paragraph [ref=e138]: Usa exactamente estos datos al hacer el depósito
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - paragraph [ref=e142]: Banco
+                - paragraph [ref=e143]: Banco Industrial (BI)
+              - button "Copiar Banco Industrial (BI)" [ref=e144]:
+                - img [ref=e145]
+                - generic [ref=e148]: Copiar
+            - generic [ref=e149]:
+              - generic [ref=e150]:
+                - paragraph [ref=e151]: Tipo de cuenta
+                - paragraph [ref=e152]: Monetaria
+              - button "Copiar Monetaria" [ref=e153]:
+                - img [ref=e154]
+                - generic [ref=e157]: Copiar
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - paragraph [ref=e160]: Número de cuenta
+                - paragraph [ref=e161]: 001-045231-8
+              - button "Copiar 001-045231-8" [ref=e162]:
+                - img [ref=e163]
+                - generic [ref=e166]: Copiar
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - paragraph [ref=e169]: Nombre del beneficiario
+                - paragraph [ref=e170]: Rotaract Aurora
+              - button "Copiar Rotaract Aurora" [ref=e171]:
+                - img [ref=e172]
+                - generic [ref=e175]: Copiar
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - paragraph [ref=e178]: Monto de inscripción
+                - paragraph [ref=e179]: Q 50.00
+              - button "Copiar Q 50.00" [ref=e180]:
+                - img [ref=e181]
+                - generic [ref=e184]: Copiar
+        - generic [ref=e185]:
+          - img [ref=e186]
+          - paragraph [ref=e188]: "Importante: Transfiere el monto exacto. Pagos parciales o montos incorrectos pueden retrasar tu aprobación."
+        - button "Ya revisé los pasos — Continuar" [ref=e189]
+    - paragraph [ref=e190]:
+      - text: ¿Tienes dudas?
+      - link "Contáctanos" [ref=e191] [cursor=pointer]:
+        - /url: mailto:rotaractaurora@gmail.com
+  - contentinfo [ref=e67]:
+    - generic [ref=e68]:
+      - generic [ref=e69]: © 2026 Quiniela Mundial. Todos los derechos reservados.
+      - generic [ref=e70]:
+        - link "Privacidad" [ref=e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Términos" [ref=e72] [cursor=pointer]:
+          - /url: "#"
+        - link "Centro de ayuda" [ref=e73] [cursor=pointer]:
+          - /url: "#"

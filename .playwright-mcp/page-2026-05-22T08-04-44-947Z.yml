@@ -1,0 +1,28 @@
+- generic [ref=e51]:
+  - heading "Completa tu perfil" [level=1] [ref=e52]
+  - paragraph [ref=e53]: Necesitamos unos datos más para activar tu cuenta.
+  - generic [ref=e54]:
+    - generic [ref=e55]:
+      - text: Nombre completo
+      - textbox "Nombre completo" [ref=e56]:
+        - /placeholder: Diego López
+        - text: Admin Quiniela
+    - generic [ref=e57]:
+      - text: Usuario
+      - textbox "Usuario" [ref=e58]:
+        - /placeholder: diego.lopez
+        - text: admin.quiniela.local
+    - generic [ref=e59]:
+      - text: Teléfono
+      - generic [ref=e60]:
+        - generic [ref=e61]: "+502"
+        - textbox "Teléfono" [ref=e62]:
+          - /placeholder: "31234567"
+          - text: "31234567"
+    - generic [ref=e63]:
+      - text: Correo de contacto
+      - textbox "Correo de contacto" [ref=e64]:
+        - /placeholder: diego@example.com
+        - text: admin@quiniela.local
+    - paragraph [ref=e67]: Tu sesión expiró. Por favor, inicia sesión nuevamente.
+    - button "Continuar" [ref=e65]
